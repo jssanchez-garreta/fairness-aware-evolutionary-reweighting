@@ -53,16 +53,20 @@ directory.
 
 Clone the repository:
 
+```bash
 git clone https://github.com/jssanchez-garreta/fairness-aware-evolutionary-reweighting.git
 cd fairness-aware-evolutionary-reweighting
 ```
 
 Install dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
 ## Repository Structure
 
+```text
 fairness-aware-evolutionary-reweighting/
 │
 ├── data/
@@ -76,25 +80,32 @@ fairness-aware-evolutionary-reweighting/
 ├── requirements.txt
 │
 └── README.md
+```
 
 ## Running Experiments
 
 Example execution:
 
+```bash
 python src/models/genetic_xgboost.py
+```
 
 Other supported models:
 
+```bash
 python src/models/genetic_lightgbm.py
 python src/models/genetic_random_forest.py
 python src/models/genetic_logistic_regression.py
+```
 
 ## Statistical Analysis
 
 To generate aggregated Pareto dominance reports and
 publication-ready figures:
 
-python src/analysis/global_analysis.py
+```bash
+python src/analysis/global_Analysis.py
+```
 
 ## Reproducibility
 
