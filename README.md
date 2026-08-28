@@ -121,7 +121,13 @@ pipeline used in the manuscript, including:
 
 ## Citation
 
-Citation information will be added after publication.
+If you use this repository in academic work, please cite the associated manuscript:
+
+J. S. Sánchez and V. García
+
+"A model-agnostic evolutionary instance reweighting framework for fairness-aware machine learning"
+
+(full citation will be added upon publication).
 
 ## License
 
